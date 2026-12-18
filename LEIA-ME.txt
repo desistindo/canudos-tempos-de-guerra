@@ -1,0 +1,49 @@
+CANUDOS — TEMPOS DE GUERRA
+Versão jogável de campanha solo · v1.0
+
+COMO ABRIR
+1. Extraia o arquivo ZIP inteiro para uma pasta.
+2. Abra CanudosWar/index.html no Chrome, Edge ou Firefox atualizado.
+3. Escolha Português ou English antes de entrar no jogo.
+4. Leia a introdução curta, veja o resumo das regras, escolha o mapa e a facção.
+5. O manual completo fica disponível pelo painel do jogo e no arquivo manual.html.
+
+IMPORTANTE
+- Mantenha a pasta assets ao lado de index.html e manual.html.
+- O jogo funciona localmente, sem instalação e sem conta. A fonte web opcional pode exigir internet; há fontes de sistema como fallback.
+- O jogo é uma interpretação tática inspirada no período, não uma reconstituição literal de batalhas, unidades ou operações históricas.
+
+CONTROLES
+- Clique numa miniatura ou carta para consultar a ficha.
+- Mover: selecione uma peça, clique em Mover e escolha uma casa destacada.
+- Atacar: selecione a peça, clique em Atacar e escolha um alvo válido.
+- Combinar: selecione a primeira peça, clique em Combinar, selecione uma segunda aliada e depois o alvo.
+- Explorar: selecione uma peça e use Explorar para revelar a região próxima.
+- Mobilizar: depois de revelar um ponto de mobilização, uma peça deve estar sobre ele; a Médica pode ativá-lo a até duas casas. Custa 2 tempos. A vaga extra é liberada na próxima fase, sem aumentar o orçamento de recrutamento.
+- Cada turno oferece seis tempos compartilhados pelo exército.
+
+MECÂNICAS
+- 12 classes / funções; deck de 22 cartas por facção, com repetições.
+- 4 cartas reveladas por fase; orçamento de 8 pontos; até 3 recrutamentos normais. Mobilização ativa uma quarta vaga, mantendo o mesmo orçamento.
+- 3 fases, 2 rodadas por fase, 6 tempos por turno.
+- Captura direta: sem pontos de vida, dano, armadura ou dados.
+- 4 terrenos: Caatinga, Mata, Brejo e Serrote.
+- 4 descobertas aleatórias na zona central: mobilização, mantimentos, posto de observação e trilha antiga.
+- O computador controla a facção adversária com IA heurística simples.
+
+FONTES HISTÓRICAS DE REFERÊNCIA
+- Museu da República — Cronologia resumida da Guerra de Canudos.
+  https://museudarepublica.museus.gov.br/wp-content/uploads/2017/10/CronoCanudos.pdf
+- Museu Histórico Nacional — Coleção Canudos e fotografias de Flávio de Barros.
+  https://atom-museuhistorico.museus.gov.br/downloads/canudos.pdf
+- ANPUH — Canudos: uma guerra, muitas mulheres.
+  https://anpuh.org.br/uploads/anais-simposios/pdf/2019-01/1548772190_57b24868707dab13ef17379ea476e7ac.pdf
+- Robert M. Levine — Canudos in the National Context.
+  https://www.cambridge.org/core/journals/americas/article/canudos-in-the-national-context/07612D17D3EF6F7FB6739842FC9146BB
+
+ARQUIVOS
+- index.html — jogo.
+- manual.html — manual bilíngue ilustrado.
+- assets/portraits — retratos das fichas e cartas.
+- assets/miniatures — miniaturas das peças do tabuleiro.
+- assets/maps — arte de ambientação e pranchas ilustrativas.
